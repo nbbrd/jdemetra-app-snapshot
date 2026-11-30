@@ -163,7 +163,7 @@
                 <plugin>
                     <groupId>com.github.nbbrd.nbbrd-maven-tools</groupId>
                     <artifactId>bundle-maven-plugin</artifactId>
-                    <version>1.5.0</version>
+                    <version>1.6.0</version>
                 </plugin>
             </plugins>
         </pluginManagement>
